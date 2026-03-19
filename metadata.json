@@ -1,0 +1,7 @@
+{
+  "name": "L'Artiste Café",
+  "description": "A premium, fully dynamic café platform with admin dashboard, order tracking, and immersive UI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
